@@ -14,6 +14,8 @@ public class TopDownMovement : MonoBehaviour
     private Animator animator; // --- мнбне ---
     private Vector2 currentVelocity;
     private bool isMoving; // --- мнбне ---
+    public AudioSource audioSource;
+    
 
     void Awake()
     {
@@ -28,8 +30,10 @@ public class TopDownMovement : MonoBehaviour
     {
         Vector2 input = new Vector2(
             Input.GetAxisRaw("Horizontal"),
-            Input.GetAxisRaw("Vertical")
-        ).normalized;
+            Input.GetAxisRaw("Vertical")).normalized;
+        audioSource.pitch = Random.Range(0.85f, 1.15f);
+        audioSource.Play();
+        
 
         // --- кнцхйю оепебнпнрю ---
         if (input.x < 0f) spriteRenderer.flipX = false;
@@ -54,6 +58,8 @@ public class TopDownMovement : MonoBehaviour
 
     void FixedUpdate()
     {
+        
         rb.MovePosition(rb.position + currentVelocity * Time.fixedDeltaTime);
+        
     }
 }

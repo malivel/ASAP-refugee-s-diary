@@ -406,12 +406,12 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 1806750769}
         m_TargetAssemblyTypeName: BookManager, Assembly-CSharp
-        m_MethodName: UnlockNextPage
-        m_Mode: 1
+        m_MethodName: UnlockPage
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 4
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -689,7 +689,7 @@ AudioSource:
   SpatializePostEffects: 0
   Priority: 128
   DopplerLevel: 1
-  MinDistance: 1
+  MinDistance: 0.97092867
   MaxDistance: 500
   Pan2D: 0
   rolloffMode: 0
@@ -778,6 +778,7 @@ GameObject:
   - component: {fileID: 479921543}
   - component: {fileID: 479921544}
   - component: {fileID: 479921545}
+  - component: {fileID: 479921546}
   m_Layer: 0
   m_Name: mosh_1
   m_TagString: Untagged
@@ -946,6 +947,102 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!82 &479921546
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 479921539}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 975107dc8475fc2438591fa42a2b10b6, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 10
+  MaxDistance: 25
+  Pan2D: 0
+  rolloffMode: 2
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0.6666667
+      value: 1
+      inSlope: -1.5005997
+      outSlope: -1.5005997
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.9924927
+      value: 0
+      inSlope: -0.66693276
+      outSlope: -0.66693276
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1008,7 +1105,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 6.4948354
+  orthographic size: 5.9451966
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -1036,7 +1133,8 @@ Transform:
   m_LocalPosition: {x: 1.1, y: 0.3, z: -8.326}
   m_LocalScale: {x: 0.6703, y: 0.6703, z: 0.6703}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 923087972}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &519420034
@@ -1375,6 +1473,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4289767438649365336, guid: 2af61bdb79117d34390e9d669d683842, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1500
+      objectReference: {fileID: 0}
+    - target: {fileID: 8316329857346355421, guid: 2af61bdb79117d34390e9d669d683842, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
+      objectReference: {fileID: 0}
+    - target: {fileID: 8452910360023465224, guid: 2af61bdb79117d34390e9d669d683842, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
+      objectReference: {fileID: 0}
     - target: {fileID: 9111255000186280441, guid: 2af61bdb79117d34390e9d669d683842, type: 3}
       propertyPath: m_Name
       value: book_son_yagoda
@@ -1660,6 +1770,7 @@ GameObject:
   - component: {fileID: 774339748}
   - component: {fileID: 774339747}
   - component: {fileID: 774339746}
+  - component: {fileID: 774339750}
   m_Layer: 0
   m_Name: fish1
   m_TagString: Untagged
@@ -1680,6 +1791,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   animator: {fileID: 774339747}
+  ass: {fileID: 774339750}
 --- !u!95 &774339747
 Animator:
   serializedVersion: 5
@@ -1768,6 +1880,102 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &774339750
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 774339745}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: e992b63d8fe34704fbf9516f3ff1653d, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &780093675
 GameObject:
   m_ObjectHideFlags: 0
@@ -2047,12 +2255,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1806750769}
         m_TargetAssemblyTypeName: BookManager, Assembly-CSharp
-        m_MethodName: UnlockNextPage
-        m_Mode: 1
+        m_MethodName: UnlockPage
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 5
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -2402,6 +2610,7 @@ GameObject:
   - component: {fileID: 930376450}
   - component: {fileID: 930376451}
   - component: {fileID: 930376452}
+  - component: {fileID: 930376453}
   m_Layer: 3
   m_Name: Hero
   m_TagString: Untagged
@@ -2424,6 +2633,7 @@ MonoBehaviour:
   moveSpeed: 5
   acceleration: 20
   deceleration: 25
+  audioSource: {fileID: 930376453}
 --- !u!212 &930376448
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2574,6 +2784,111 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!82 &930376453
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 930376446}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 8589ea57bd3cb1945a7f297eab7ba2d2, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 8
+  MaxDistance: 20
+  Pan2D: 0
+  rolloffMode: 2
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0.4
+      value: 1
+      inSlope: -2.5009959
+      outSlope: -2.5009959
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.5953186
+      value: 0.45295715
+      inSlope: -0.62524897
+      outSlope: -0.62524897
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.9380188
+      value: 0
+      inSlope: -0.4001595
+      outSlope: -0.4001595
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &947653576
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2582,6 +2897,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1936880726}
     m_Modifications:
+    - target: {fileID: 874502010206950164, guid: a4f8c8b380f382a43a91622143d0817b, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
+      objectReference: {fileID: 0}
+    - target: {fileID: 1926521382123237455, guid: a4f8c8b380f382a43a91622143d0817b, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1500
+      objectReference: {fileID: 0}
     - target: {fileID: 3766351084716088510, guid: a4f8c8b380f382a43a91622143d0817b, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.99117166
@@ -2633,6 +2956,10 @@ PrefabInstance:
     - target: {fileID: 3766351084716088510, guid: a4f8c8b380f382a43a91622143d0817b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6496794480464445050, guid: a4f8c8b380f382a43a91622143d0817b, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
       objectReference: {fileID: 0}
     - target: {fileID: 8405165525192774159, guid: a4f8c8b380f382a43a91622143d0817b, type: 3}
       propertyPath: m_Name
@@ -2745,15 +3072,15 @@ RectTransform:
   m_GameObject: {fileID: 1027590844}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 5.125, z: 1}
+  m_LocalScale: {x: 1.6718, y: 8.567975, z: 1.6718}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 923087972}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 465, y: -238}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 1022, y: -405}
+  m_SizeDelta: {x: 454.52, y: 85.21}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1027590846
 MonoBehaviour:
@@ -2994,12 +3321,12 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 1806750769}
         m_TargetAssemblyTypeName: BookManager, Assembly-CSharp
-        m_MethodName: UnlockNextPage
-        m_Mode: 1
+        m_MethodName: UnlockPage
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 1
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -3121,7 +3448,7 @@ AudioSource:
   m_audioClip: {fileID: 8300000, guid: 9807d81ccc9d3764f900591f69a45dfe, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
-  m_Pitch: 1
+  m_Pitch: 0.58
   Loop: 0
   Mute: 0
   Spatialize: 0
@@ -3436,6 +3763,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1592967778922760281, guid: 5f44f282cb6d68b40b21421a3399a8dd, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1500
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547077449491532477, guid: 5f44f282cb6d68b40b21421a3399a8dd, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
+      objectReference: {fileID: 0}
     - target: {fileID: 6507966465190467739, guid: 5f44f282cb6d68b40b21421a3399a8dd, type: 3}
       propertyPath: m_Name
       value: book_kaban
@@ -3443,6 +3778,10 @@ PrefabInstance:
     - target: {fileID: 6507966465190467739, guid: 5f44f282cb6d68b40b21421a3399a8dd, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7133354790739062029, guid: 5f44f282cb6d68b40b21421a3399a8dd, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3844,6 +4183,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1936880726}
     m_Modifications:
+    - target: {fileID: 241023663066515838, guid: 1be2b7677d0e69740a983256cd2fad02, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1500
+      objectReference: {fileID: 0}
     - target: {fileID: 406875608968700123, guid: 1be2b7677d0e69740a983256cd2fad02, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9906857
@@ -3903,6 +4246,14 @@ PrefabInstance:
     - target: {fileID: 485608606999386928, guid: 1be2b7677d0e69740a983256cd2fad02, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3694222414663762428, guid: 1be2b7677d0e69740a983256cd2fad02, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
+      objectReference: {fileID: 0}
+    - target: {fileID: 4497182247850542321, guid: 1be2b7677d0e69740a983256cd2fad02, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4041,12 +4392,12 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 1806750769}
         m_TargetAssemblyTypeName: BookManager, Assembly-CSharp
-        m_MethodName: UnlockNextPage
-        m_Mode: 1
+        m_MethodName: UnlockPage
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 2
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -4156,17 +4507,33 @@ PrefabInstance:
       propertyPath: m_Name
       value: pusto
       objectReference: {fileID: 0}
+    - target: {fileID: 5427868957169478857, guid: 7b6de7f19dd87ee409d120f3bfc033e9, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1000
+      objectReference: {fileID: 0}
+    - target: {fileID: 7021635592262293722, guid: 7b6de7f19dd87ee409d120f3bfc033e9, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 127.74827
+      objectReference: {fileID: 0}
+    - target: {fileID: 7021635592262293722, guid: 7b6de7f19dd87ee409d120f3bfc033e9, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 127.74827
+      objectReference: {fileID: 0}
+    - target: {fileID: 7021635592262293722, guid: 7b6de7f19dd87ee409d120f3bfc033e9, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 127.74827
+      objectReference: {fileID: 0}
     - target: {fileID: 7021635592262293722, guid: 7b6de7f19dd87ee409d120f3bfc033e9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5
+      value: -215
       objectReference: {fileID: 0}
     - target: {fileID: 7021635592262293722, guid: 7b6de7f19dd87ee409d120f3bfc033e9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5
+      value: 88
       objectReference: {fileID: 0}
     - target: {fileID: 7021635592262293722, guid: 7b6de7f19dd87ee409d120f3bfc033e9, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -4830.0005
+      value: -7013.5
       objectReference: {fileID: 0}
     - target: {fileID: 7021635592262293722, guid: 7b6de7f19dd87ee409d120f3bfc033e9, type: 3}
       propertyPath: m_LocalRotation.w
@@ -4336,6 +4703,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1806750769}
+        m_TargetAssemblyTypeName: BookManager, Assembly-CSharp
+        m_MethodName: UnlockPage
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 3
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!61 &1536931550
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4491,8 +4870,8 @@ Transform:
   m_GameObject: {fileID: 1643166197}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 195, y: -33, z: -3592.244}
-  m_LocalScale: {x: 21.379967, y: 21.379967, z: 21.379967}
+  m_LocalPosition: {x: 614, y: -33, z: -3592.244}
+  m_LocalScale: {x: 80.92908, y: 80.92908, z: 80.92908}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 923087972}
@@ -4564,6 +4943,18 @@ PrefabInstance:
     - target: {fileID: 447518959224581717, guid: cd785e98cdbaf4341ad01f03c02a2d89, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 857682935916980337, guid: cd785e98cdbaf4341ad01f03c02a2d89, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
+      objectReference: {fileID: 0}
+    - target: {fileID: 3194818432158413235, guid: cd785e98cdbaf4341ad01f03c02a2d89, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
+      objectReference: {fileID: 0}
+    - target: {fileID: 4615497682605306658, guid: cd785e98cdbaf4341ad01f03c02a2d89, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1500
       objectReference: {fileID: 0}
     - target: {fileID: 5563090049422193301, guid: cd785e98cdbaf4341ad01f03c02a2d89, type: 3}
       propertyPath: m_LocalScale.x
@@ -5190,8 +5581,8 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 1806750769}
         m_TargetAssemblyTypeName: BookManager, Assembly-CSharp
-        m_MethodName: UnlockNextPage
-        m_Mode: 1
+        m_MethodName: UnlockPage
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -5227,6 +5618,18 @@ PrefabInstance:
     - target: {fileID: 852958030110904618, guid: 3dfa212a544219e45a087eaa8438cbb8, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1673509929811995861, guid: 3dfa212a544219e45a087eaa8438cbb8, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
+      objectReference: {fileID: 0}
+    - target: {fileID: 2854578828778442506, guid: 3dfa212a544219e45a087eaa8438cbb8, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1500
+      objectReference: {fileID: 0}
+    - target: {fileID: 3209493178611229312, guid: 3dfa212a544219e45a087eaa8438cbb8, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
       objectReference: {fileID: 0}
     - target: {fileID: 4448305873176292203, guid: 3dfa212a544219e45a087eaa8438cbb8, type: 3}
       propertyPath: m_LocalScale.x
@@ -5279,6 +5682,10 @@ PrefabInstance:
     - target: {fileID: 4448305873176292203, guid: 3dfa212a544219e45a087eaa8438cbb8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7344136749787639356, guid: 3dfa212a544219e45a087eaa8438cbb8, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1501
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5823,7 +6230,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 519420032}
     m_Modifications:
     - target: {fileID: 49960470353236341, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
       propertyPath: sr
@@ -5835,19 +6242,27 @@ PrefabInstance:
       objectReference: {fileID: 451926597}
     - target: {fileID: 284938809600184810, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
       propertyPath: m_LocalScale.x
-      value: 21.189894
+      value: 104.292015
       objectReference: {fileID: 0}
     - target: {fileID: 284938809600184810, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
       propertyPath: m_LocalScale.y
-      value: 21.189894
+      value: 104.292015
       objectReference: {fileID: 0}
     - target: {fileID: 284938809600184810, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
       propertyPath: m_LocalScale.z
-      value: 21.189894
+      value: 104.292015
+      objectReference: {fileID: 0}
+    - target: {fileID: 284938809600184810, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 49.46
       objectReference: {fileID: 0}
     - target: {fileID: 284938809600184810, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -266
+      value: -520
+      objectReference: {fileID: 0}
+    - target: {fileID: 284938809600184810, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2982.95
       objectReference: {fileID: 0}
     - target: {fileID: 2801433675080233451, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
       propertyPath: target
@@ -5875,7 +6290,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5423012056337527792, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
       propertyPath: m_SortingOrder
-      value: 1000
+      value: 5000
+      objectReference: {fileID: 0}
+    - target: {fileID: 5898776657186914757, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5898776657186914757, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 5898776657186914757, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
       objectReference: {fileID: 0}
     - target: {fileID: 5903741207266935204, guid: 85495cc4480794f40a533d1bb08456f5, type: 3}
       propertyPath: target
@@ -6013,7 +6440,6 @@ SceneRoots:
   - {fileID: 930376449}
   - {fileID: 479921542}
   - {fileID: 700899439}
-  - {fileID: 5859051782538268842}
   - {fileID: 815680078}
   - {fileID: 740964885}
   - {fileID: 1071100932}
